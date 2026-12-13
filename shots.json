@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=emberfall" },
+  { "name": "2-move.jpg", "query": "?shot=move&seed=emberfall" },
+  { "name": "3-combat.jpg", "query": "?shot=combat&seed=emberfall" },
+  { "name": "4-victory.jpg", "query": "?shot=victory&seed=emberfall" }
+]
